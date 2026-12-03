@@ -34,9 +34,10 @@ jobs:
         run: |
           cordova platform add android
           cordova build android
+          find . -name "*.apk"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: catur-apk
-          path: catur/platforms/android/app/build/outputs/apk/**/*.apk
+          path: catur/**/*.apk
