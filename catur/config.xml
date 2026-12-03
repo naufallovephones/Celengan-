@@ -11,4 +11,5 @@
     <allow-intent href="http://*/*" />
     <allow-intent href="https://*/*" />
     <preference name="Orientation" value="portrait" />
+    <preference name="Orientation" value="portrait" />
 </widget>
